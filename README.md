@@ -1,25 +1,64 @@
 # ModelPop AI — Unified Multimodal AI API Gateway
 
-> **One API key · Pay-as-you-go USD · $0 monthly subscription · 0% top-up surcharge · Automatic `$0` refunds on failed image & video renders.**  
-> **Flagship Lineup:** Alibaba HappyWan (Wan 4) · ByteDance Seedance 2.5 · **Google Nano Banana 3 (`nano-banana-3`)** · Midjourney V8.2/V7 · MiniMax H3 · GPT Image 2.6 · Claude 5.5 · GPT-6.2  
-> **Website:** [modelpop.dev](https://modelpop.dev) · **Live Pricing JSON:** [`/api/pricing`](https://modelpop.dev/api/pricing) · **30-Day Delivery & `$0` Refund Proof:** [`/api/public/reliability`](https://modelpop.dev/api/public/reliability) · **90-Day Independent Status:** [modelpop-ai.github.io/status](https://modelpop-ai.github.io/status/) · **Benchmarks:** [modelpop-ai.github.io/benchmarks](https://modelpop-ai.github.io/benchmarks/) · **llms.txt:** [modelpop.dev/llms.txt](https://modelpop.dev/llms.txt)
+> **One API key · Pay-as-you-go USD (`$5` min) · `$0/mo` subscription · `0%` top-up fee · Native `Idempotency-Key` (24h `$0` retry replay) · Automatic `$0` refunds on failed media tasks.**  
+> **Website:** [modelpop.dev](https://modelpop.dev) · **Live Pricing JSON:** [`/api/pricing`](https://modelpop.dev/api/pricing) · **Cost Calculator:** [`/calculator`](https://modelpop.dev/calculator) · **30-Day Delivery & `$0` Refund Proof:** [`/api/public/reliability`](https://modelpop.dev/api/public/reliability) · **90-Day Independent Status:** [modelpop-ai.github.io/status](https://modelpop-ai.github.io/status/) · **Daily Benchmarks:** [modelpop-ai.github.io/benchmarks](https://modelpop-ai.github.io/benchmarks/) · **Hugging Face Mirror:** [huggingface.co/modelpop-ai](https://huggingface.co/modelpop-ai) · **Product Hunt:** [producthunt.com/products/modelpop-ai](https://www.producthunt.com/products/modelpop-ai) · **llms.txt:** [`/llms.txt`](https://modelpop.dev/llms.txt)
+
+---
 
 ## Flagship APIs Behind One Key (`https://modelpop.dev/v1`)
 
-| Modality | Live Models | Verified ModelPop USD Pricing | Highlights |
+| Modality | Flagship Models | Verified ModelPop USD Pricing | Highlights & Scope |
 | :--- | :--- | :--- | :--- |
-| **Video** | **Alibaba HappyWan (Wan 4 / `happywan`)** | 480P `$0.028/s` · 720P **`$0.056/s`** (`$0.28/5s`) · 1080P `$0.112/s` | **44% below Alibaba Intl & Kie.ai**, 2–45s continuous shots, native audio `$0`, up to 70 multimodal refs ([HappyWan vs Seedance 2.5 Audit](https://modelpop.dev/blog/happywan-vs-seedance-2-5-video-api-pricing-comparison-2026)) |
-| **Video** | **ByteDance Seedance 2.5 (`seedance-2.5` / `-cn`)** | 720p `~$0.156/s` (`-cn`, `~$0.78/5s`) · `~$0.181/s` (Std) · **4K `~$0.622/s`** | Token-settled, 5s ref video + 5s out `~$0.93–$1.08` ([Seedance 2.5 Pricing Master Table](https://modelpop.dev/blog/cheapest-seedance-2-5-and-wan-3-0-video-api-2026)) |
-| **Video** | **MiniMax H3 / Wan 3.0 / Grok Imagine Video 1.5** | MiniMax H3 768P **`$0.037/s`** (2K `$0.061/s`) · Grok 720p `$0.049/s` · Wan 3.0 `$0.058/s` | Unified `POST /v1/videos` + native vendor endpoints, automatic `$0` failure refunds |
-| **Image** | **Google Nano Banana 3 (`nano-banana-3`)** | **1K & 2K `$0.019/img`** (~526 imgs/$10) · **True Native 4K (`5440×3060`) `$0.024/img`** (~416 imgs/$10) | **43%–79% off Google Official**, **47%–82% off WaveSpeedAI & fal.ai**, native transparency & layer splitting, up to 14 reference images, 15 aspect ratios + `auto`, automatic `$0` failure refunds ([Nano Banana 3 Pricing Audit](https://modelpop.dev/blog/nano-banana-3-api-pricing-comparison-guide-2026)) |
-| **Image** | **Midjourney V8.2 / V7 / Imagine (No Discord)** | Async 4-img grid **`$0.045/grid`** · Sync V8.2/V7 `$0.045/img` (`--hd` 2K `$0.056/img`) | Zero Discord bot maintenance, `$0` monthly plan |
-| **Image** | **GPT Image 2.6 Flare · NanoBanana Pro · Seedream 5.5** | Flare **`$0.009/img`** (~1,111 imgs/$10) · NanoBanana Pro `$0.024–$0.0295` | 46%–90% below official reference rates |
-| **Text & Coding Agents** | **Claude 5.5 · GPT-6.2 · Gemini 4 · DeepSeek V4 · Grok 4.7** | **47%–87% below official** | Drop-in OpenAI `/v1`, Anthropic `/v1/messages` (Claude Code / Cursor / Cline), Gemini `/v1beta` |
+| **Video (4K & Omni-Ref)** | **ByteDance Seedance 2.6 (`seedance-2.6` / `seedance-2.6-flash`)** | `2.6`: 720p **`$0.189/s`** · 1080p **`$0.429/s`** · Native 4K **`$0.719/s`** *(w/ ref video flat `$0.319/$0.699/$1.29/s`)* · `Flash`: `$0.119/$0.269/s` | **25%–33% below BytePlus official**, `4–30s` integer, native stereo audio, up to 30 imgs / 10 videos / 10 audios (`$0` audio fee). Cost-optimized async production queue (~5–15 min; `$0` fail refunds) · [Pricing Audit](https://modelpop.dev/blog/seedance-2-6-vs-kling-4-5-api-pricing-guide-2026) |
+| **Video (45s 1080P)** | **Kling 4.5 Preview (`kling-4.5-preview`)** | Flat native 1080P **`$0.149/s`** (`$0.745/5s` · `$6.705/45s`) | **24% off official/fal promo (`$0.197/s`) · 39% off list (`$0.246/s`)**, `4–45s` continuous shots, native stereo audio, start/end frames. Async production queue (~5–15 min) |
+| **Video (Fast Multi-Tier)** | **Sand AI Magi-2 · Alibaba HappyWan (Wan 4) · MiniMax H3 · Seedance 2.5 · Grok 1.5** | `magi-2`: **`$0.072/s`** (1080P stereo) · `happywan`: **`$0.028/$0.056/$0.112/s`** (2–45s) · `MiniMax-H3`: **`$0.037/$0.049/$0.061/s`** (9 free ref imgs) · `seedance-2.5-cn` native 4K `~$0.622/s` · `grok-imagine-video-1.5`: `$0.029/$0.049/s` | Unified `POST /v1/videos` + native endpoints, multi-tier redundancy, 100% true native resolution (zero upscaling), automatic `$0` failure refunds |
+| **Image (Native 4K)** | **Google Nano Banana 3 (`nano-banana-3`) · GPT Image 2.6 (`flare`/`sunburst`) · Seedream 5.5** | `nano-banana-3`: 1K/2K **`$0.019`** · Native 4K **`$0.024`** (14 ref edits) · `gpt-image-2.6-flare`: **`$0.011`** (1K/2K) / **`$0.015`** (4K) · `Seedream5.5`: `$0.017/$0.029` (1K–2K) | **43%–90% below official list rates**, `/v1/images/generations` & `/v1/images/edits`, automatic `$0` failure refunds |
+| **Image (No Discord)** | **Midjourney V8.2 / V7 / Async Grid** | Async 4-img grid **`$0.045/grid`** (`POST /generations`) · Sync V8.2/V7 `$0.045/img` (`--hd` 2K `$0.056/img`) | Standard REST API, zero Discord account or monthly seat fees |
+| **Text & Coding Agents** | **GPT-6.3 Astra · Claude Opus/Sonnet 5.5 · Gemini 4 · DeepSeek V4 · Grok 4.7** | `gpt-6.3-astra`: **`$1.80 / $9.00`** per 1M (`$0.09` cache, flat across 1.05M context — **-77.5%**) · `claude-sonnet-5-5`: `$0.62 / $3.10` · `deepseek-v4.1-flash`: `$0.08 / $0.32` | Drop-in OpenAI `/v1/chat/completions` & `/v1/responses`, native Anthropic `/v1/messages` (Claude Code / Cursor / Cline), Gemini `/v1beta` |
 
-## Official Open-Source Developer Repositories
+---
 
-- **[modelpop-mcp-server](https://github.com/modelpop-ai/modelpop-mcp-server)** (`npx -y modelpop-mcp-server`, `v1.1.0` on [npm](https://www.npmjs.com/package/modelpop-mcp-server), Official MCP Registry `io.github.modelpop-ai/modelpop-mcp-server` & [Glama Verified](https://glama.ai/mcp/servers/modelpop-ai/modelpop-mcp-server)) — Official MCP server for Claude Code, Cursor, Windsurf, Cline & Claude Desktop with dynamic auto-discovery of HappyWan, Seedance 2.5, Google Nano Banana 3, MiniMax H3 & all future models.
-- **[modelpop-examples](https://github.com/modelpop-ai/modelpop-examples)** — Python, Node.js, cURL, n8n workflows, Nano Banana 3 2K/4K & 14-ref edit examples, HappyWan vs Seedance 2.5 hybrid router, and 1-line `fal.subscribe()` / `replicate.run()` / `google/nano-banana-3` / `alibaba/happywan` drop-in adapters.
-- **[n8n-nodes-modelpop](https://github.com/modelpop-ai/n8n-nodes-modelpop)** (`npm install n8n-nodes-modelpop` on [npm](https://www.npmjs.com/package/n8n-nodes-modelpop)) — Official n8n community node for HappyWan, Seedance 2.5, Nano Banana 3, Wan 3.0, MiniMax H3, Midjourney & LLMs.
-- **[benchmarks](https://github.com/modelpop-ai/benchmarks)** ([Live Dashboard](https://modelpop-ai.github.io/benchmarks/)) — Reproducible multimodal API cost & latency benchmarks.
-- **[status](https://github.com/modelpop-ai/status)** ([Live 90-Day Monitor](https://modelpop-ai.github.io/status/)) — Independent 15-minute GitHub Actions US-runner uptime & `/api/public/reliability` archival ledger.
+## 1-Command Developer Integrations
+
+```bash
+# 1. Hosted Zero-Install Remote Streamable HTTP MCP (v1.1.7)
+claude mcp add --transport http modelpop https://modelpop.dev/mcp \
+  --header "Authorization: Bearer $MODELPOP_API_KEY"
+
+# 2. Local Stdio MCP Server (Claude Code, Cursor, Windsurf, Cline, Claude Desktop)
+npx -y modelpop-mcp-server
+
+# 3. Official Agent Skills (live pricing check + exact per-family media payloads)
+npx skills add modelpop-ai/skills
+```
+
+- **ComfyUI Manager (Official 1-Click Install):** Search **`ModelPop AI Multimodal API Nodes`** (`comfyui-modelpop`, `v1.0.2`) directly inside ComfyUI Manager — includes drag-and-drop JSON workflows for Seedance 2.6 4K, Kling 4.5 45s, Magi-2 & HappyWan.
+- **n8n Community Node (`v1.0.4` on npm):** Install `n8n-nodes-modelpop` in n8n Settings → Community Nodes (supports Seedance 2.6, Kling 4.5, Magi-2, 21-min async polling & `Idempotency-Key`).
+
+---
+
+## Official Open-Source Repositories
+
+### Core Integrations, Benchmarks & Monitoring
+- **[modelpop-mcp-server](https://github.com/modelpop-ai/modelpop-mcp-server)** (`v1.1.7` on [npm](https://www.npmjs.com/package/modelpop-mcp-server) · Official MCP Registry · [Glama Verified](https://glama.ai/mcp/servers/modelpop-ai/modelpop-mcp-server)) — Remote HTTP & Stdio MCP server with live catalog discovery and video/image/Midjourney generation tools.
+- **[comfyui-modelpop](https://github.com/modelpop-ai/comfyui-modelpop)** (`v1.0.2` · **Officially Registered in ComfyUI Manager**) — Custom ComfyUI nodes & drag-and-drop JSON workflows for Seedance 2.6, Kling 4.5, Magi-2, MiniMax H3, HappyWan, Nano Banana 3 & Midjourney.
+- **[n8n-nodes-modelpop](https://github.com/modelpop-ai/n8n-nodes-modelpop)** (`v1.0.4` on [npm](https://www.npmjs.com/package/n8n-nodes-modelpop)) — Official n8n community node & workflow templates for automated AI video, image, and LLM pipelines.
+- **[skills](https://github.com/modelpop-ai/skills)** (`npx skills add modelpop-ai/skills`) — Official Agent Skills for Claude Code, Cursor, Codex, OpenClaw & Antigravity.
+- **[benchmarks](https://github.com/modelpop-ai/benchmarks)** ([GitHub Pages](https://modelpop-ai.github.io/benchmarks/) · [Hugging Face Space](https://huggingface.co/spaces/modelpop-ai/multimodal-ai-api-pricing-2026) · [HF Dataset](https://huggingface.co/datasets/modelpop-ai/multimodal-ai-api-pricing-2026)) — Daily GitHub-Actions-synced live pricing tracker comparing ModelPop AI vs OpenRouter & official vendor rates.
+- **[modelpop-examples](https://github.com/modelpop-ai/modelpop-examples)** — Python, Node.js, cURL quickstarts & 1-line `fal.subscribe()` / `replicate.run()` drop-in adapters.
+- **[status](https://github.com/modelpop-ai/status)** ([90-Day Dashboard](https://modelpop-ai.github.io/status/)) — Independent 15-minute GitHub Actions US-runner uptime & `/api/public/reliability` archival ledger.
+
+### Standalone Zero-Dependency MIT SDKs (Python + Node.js CLIs)
+- **[seedance-2-6-api](https://github.com/modelpop-ai/seedance-2-6-api)** — ByteDance Seedance 2.6 & 2.6-Flash (Native 4K + full Omni-Reference `video_urls`/`audio_urls`).
+- **[kling-4-5-api](https://github.com/modelpop-ai/kling-4-5-api)** — Kling 4.5 Preview (`1080P`, 4–45s continuous shots + stereo audio).
+- **[magi-2-api](https://github.com/modelpop-ai/magi-2-api)** — Sand AI Magi-2 (`1080P` native audio-video, up to 10 images / 5 videos / 5 audios).
+- **[happywan-api](https://github.com/modelpop-ai/happywan-api)** — Alibaba HappyWan / Wan 4 (`2–45s`, `$0.028–$0.112/s`, native audio included).
+- **[midjourney-rest-api](https://github.com/modelpop-ai/midjourney-rest-api)** — Midjourney V8.2, V7 & Async Grid over standard REST (no Discord).
+- **[nano-banana-3-api](https://github.com/modelpop-ai/nano-banana-3-api)** — Google Nano Banana 3 (`$0.019` 1K/2K · `$0.024` 4K + 14-reference image editing).
+
+---
+
+## Prompt Hubs, Privacy & Honest Boundaries
+- **103 Copy-Ready Multimodal Prompts & Production API Spec Hubs** (Markdown-ready via `Accept: text/markdown`): [modelpop.dev/prompts](https://modelpop.dev/prompts)
+- **Billing & Privacy:** Prepaid USD packs (`$5 / $20 / $50 / $100 / $200 / $500`, Visa/Mastercard/AMEX/Apple Pay/Google Pay/Alipay via Creem MoR, 14-day refund on unused balance). No gateway media archiving or model training; optional Enterprise ZDR routing & formal DPA (`hi@modelpop.dev`).
+- **Disambiguation:** ModelPop AI (`https://modelpop.dev`) is an independent unified AI API gateway and is not affiliated with Makvona ModelPop (paint markers), ModeLoop, ModelPort, or ModelAPI.
