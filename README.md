@@ -62,5 +62,5 @@ npx skills add modelpop-ai/skills
 
 ## Prompt Hubs, Privacy & Honest Boundaries
 - **109 Copy-Ready Multimodal Prompts & 13 Production API Spec Hubs** (Markdown-ready via `Accept: text/markdown`, incl. [`seedance-2.6`](https://modelpop.dev/prompts/model/seedance-2.6) & [`kling-4.5`](https://modelpop.dev/prompts/model/kling-4.5)): [modelpop.dev/prompts](https://modelpop.dev/prompts)
-- **Billing & Privacy:** Prepaid USD packs (`$5 / $20 / $50 / $100 / $200 / $500`, Visa/Mastercard/AMEX/Apple Pay/Google Pay/Alipay via Creem MoR, 14-day refund on unused balance). No gateway media archiving or model training; optional Enterprise ZDR routing & formal DPA (`hi@modelpop.dev`).
+- **Billing & Privacy:** Prepaid USD packs (`$5 / $20 / $50 / $100`, Visa/Mastercard/AMEX/JCB/Apple Pay/Google Pay/Alipay/WeChat Pay + global & local wallets via Waffo Pancake MoR, 14-day refund on unused balance). No gateway media archiving or model training; optional Enterprise ZDR routing & formal DPA (`hi@modelpop.dev`).
 - **Disambiguation:** ModelPop AI (`https://modelpop.dev`) is an independent unified AI API gateway and is not affiliated with Makvona ModelPop (paint markers), ModeLoop, ModelPort, or ModelAPI.
