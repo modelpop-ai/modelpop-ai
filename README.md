@@ -54,11 +54,13 @@ npx skills add modelpop-ai/skills
 - **[magi-2-api](https://github.com/modelpop-ai/magi-2-api)** — Sand AI Magi-2 (`1080P` native audio-video, up to 10 images / 5 videos / 5 audios).
 - **[happywan-api](https://github.com/modelpop-ai/happywan-api)** — Alibaba HappyWan / Wan 4 (`2–45s`, `$0.028–$0.112/s`, native audio included).
 - **[midjourney-rest-api](https://github.com/modelpop-ai/midjourney-rest-api)** — Midjourney V8.2, V7 & Async Grid over standard REST (no Discord).
+- **[gpt-6-3-astra-api](https://github.com/modelpop-ai/gpt-6-3-astra-api)** — OpenAI GPT-6.3 Astra (`$1.80/$9.00` per 1M, `$0.09` cache, `-77.5%`, flat across 1.05M context, `/v1/chat/completions` & `/v1/responses`).
+- **[minimax-h3-api](https://github.com/modelpop-ai/minimax-h3-api)** — MiniMax-H3 (`$0.037–$0.061/s`, **9 free reference images**, `4–30s`) & H3-Max (`4K $0.144/s`).
 - **[nano-banana-3-api](https://github.com/modelpop-ai/nano-banana-3-api)** — Google Nano Banana 3 (`$0.019` 1K/2K · `$0.024` 4K + 14-reference image editing).
 
 ---
 
 ## Prompt Hubs, Privacy & Honest Boundaries
-- **103 Copy-Ready Multimodal Prompts & Production API Spec Hubs** (Markdown-ready via `Accept: text/markdown`): [modelpop.dev/prompts](https://modelpop.dev/prompts)
+- **109 Copy-Ready Multimodal Prompts & 13 Production API Spec Hubs** (Markdown-ready via `Accept: text/markdown`, incl. [`seedance-2.6`](https://modelpop.dev/prompts/model/seedance-2.6) & [`kling-4.5`](https://modelpop.dev/prompts/model/kling-4.5)): [modelpop.dev/prompts](https://modelpop.dev/prompts)
 - **Billing & Privacy:** Prepaid USD packs (`$5 / $20 / $50 / $100 / $200 / $500`, Visa/Mastercard/AMEX/Apple Pay/Google Pay/Alipay via Creem MoR, 14-day refund on unused balance). No gateway media archiving or model training; optional Enterprise ZDR routing & formal DPA (`hi@modelpop.dev`).
 - **Disambiguation:** ModelPop AI (`https://modelpop.dev`) is an independent unified AI API gateway and is not affiliated with Makvona ModelPop (paint markers), ModeLoop, ModelPort, or ModelAPI.
