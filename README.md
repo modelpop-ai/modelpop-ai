@@ -14,14 +14,14 @@
 | **Video (Fast Multi-Tier)** | **Sand AI Magi-2 · Alibaba HappyWan (Wan 4) · MiniMax H3 · Seedance 2.5 · Grok 1.5** | `magi-2`: **`$0.072/s`** (1080P stereo) · `happywan`: **`$0.028/$0.056/$0.112/s`** (2–45s) · `MiniMax-H3`: **`$0.037/$0.049/$0.061/s`** (9 free ref imgs) · `seedance-2.5-cn` native 4K `~$0.622/s` · `grok-imagine-video-1.5`: `$0.029/$0.049/s` | Unified `POST /v1/videos` + native endpoints, multi-tier redundancy, 100% true native resolution (zero upscaling), automatic `$0` failure refunds |
 | **Image (Native 4K)** | **Google Nano Banana 3 (`nano-banana-3`) · GPT Image 2.6 (`flare`/`sunburst`) · Seedream 5.5** | `nano-banana-3`: 1K/2K **`$0.019`** · Native 4K **`$0.024`** (14 ref edits) · `gpt-image-2.6-flare`: **`$0.011`** (1K/2K) / **`$0.015`** (4K) · `Seedream5.5`: `$0.017/$0.029` (1K–2K) | **43%–90% below official list rates**, `/v1/images/generations` & `/v1/images/edits`, automatic `$0` failure refunds |
 | **Image (No Discord)** | **Midjourney V8.2 / V7 / Async Grid** | Async 4-img grid **`$0.045/grid`** (`POST /generations`) · Sync V8.2/V7 `$0.045/img` (`--hd` 2K `$0.056/img`) | Standard REST API, zero Discord account or monthly seat fees |
-| **Text & Coding Agents** | **GPT-6.3 Astra · Claude Opus/Sonnet 5.5 · Gemini 4 · DeepSeek V4 · Grok 4.7** | `gpt-6.3-astra`: **`$1.80 / $9.00`** per 1M (`$0.09` cache, flat across 1.05M context — **-77.5%**) · `claude-sonnet-5-5`: `$0.62 / $3.10` · `deepseek-v4.1-flash`: `$0.08 / $0.32` | Drop-in OpenAI `/v1/chat/completions` & `/v1/responses`, native Anthropic `/v1/messages` (Claude Code / Cursor / Cline), Gemini `/v1beta` |
+| **Text & Coding Agents** | **GPT-6.3 Astra · Claude Opus 5.6 / 5.5 / Sonnet 5.5 · Gemini 4 · DeepSeek V4 · Grok 4.7** | `gpt-6.3-astra`: **`$1.80 / $9.00`** per 1M (`$0.09` cache, flat across 1.05M context — **-77.5%**) · `claude-opus-5-6` (1M ctx, 128K out, adaptive thinking): **`$1.25 / $6.25`** (**-69%**) · `claude-sonnet-5-5`: `$0.62 / $3.10` · `deepseek-v4.1-flash`: `$0.08 / $0.32` | Drop-in OpenAI `/v1/chat/completions` & `/v1/responses`, native Anthropic `/v1/messages` (Claude Code / Cursor / Cline), Gemini `/v1beta` |
 
 ---
 
 ## 1-Command Developer Integrations
 
 ```bash
-# 1. Hosted Zero-Install Remote Streamable HTTP MCP (v1.1.7)
+# 1. Hosted Zero-Install Remote Streamable HTTP MCP (v1.1.8)
 claude mcp add --transport http modelpop https://modelpop.dev/mcp \
   --header "Authorization: Bearer $MODELPOP_API_KEY"
 
@@ -40,7 +40,7 @@ npx skills add modelpop-ai/skills
 ## Official Open-Source Repositories
 
 ### Core Integrations, Benchmarks & Monitoring
-- **[modelpop-mcp-server](https://github.com/modelpop-ai/modelpop-mcp-server)** (`v1.1.7` on [npm](https://www.npmjs.com/package/modelpop-mcp-server) · Official MCP Registry · [Glama Verified](https://glama.ai/mcp/servers/modelpop-ai/modelpop-mcp-server)) — Remote HTTP & Stdio MCP server with live catalog discovery and video/image/Midjourney generation tools.
+- **[modelpop-mcp-server](https://github.com/modelpop-ai/modelpop-mcp-server)** (`v1.1.8` on [npm](https://www.npmjs.com/package/modelpop-mcp-server) · Official MCP Registry · [Glama Verified](https://glama.ai/mcp/servers/modelpop-ai/modelpop-mcp-server) · [mcptry Verified](https://mcptry.com/servers/io.github.modelpop-ai/modelpop-mcp-server)) — Remote HTTP & Stdio MCP server with live catalog discovery and video/image/Midjourney generation tools.
 - **[comfyui-modelpop](https://github.com/modelpop-ai/comfyui-modelpop)** (`v1.0.2` · **Officially Registered in ComfyUI Manager**) — Custom ComfyUI nodes & drag-and-drop JSON workflows for Seedance 2.6, Kling 4.5, Magi-2, MiniMax H3, HappyWan, Nano Banana 3 & Midjourney.
 - **[n8n-nodes-modelpop](https://github.com/modelpop-ai/n8n-nodes-modelpop)** (`v1.0.4` on [npm](https://www.npmjs.com/package/n8n-nodes-modelpop)) — Official n8n community node & workflow templates for automated AI video, image, and LLM pipelines.
 - **[skills](https://github.com/modelpop-ai/skills)** (`npx skills add modelpop-ai/skills`) — Official Agent Skills for Claude Code, Cursor, Codex, OpenClaw & Antigravity.
