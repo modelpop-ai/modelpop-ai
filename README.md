@@ -1,5 +1,7 @@
 # ModelPop AI — Unified Multimodal AI API Gateway
 
+[![ModelPop AI - One API for Seedance 2.6 4K, Kling 4.5 & 50+ AI models | Product Hunt](https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1369332&theme=light)](https://www.producthunt.com/products/modelpop-ai?embed=true&utm_source=badge-featured&utm_medium=badge&utm_campaign=badge-modelpop-ai)
+
 > **One API key · Pay-as-you-go USD (`$5` min) · `$0/mo` subscription · `0%` top-up fee · Native `Idempotency-Key` (24h `$0` retry replay) · Automatic `$0` refunds on failed media tasks.**  
 > **Website:** [modelpop.dev](https://modelpop.dev) · **Live Pricing JSON:** [`/api/pricing`](https://modelpop.dev/api/pricing) · **Cost Calculator:** [`/calculator`](https://modelpop.dev/calculator) · **30-Day Delivery & `$0` Refund Proof:** [`/api/public/reliability`](https://modelpop.dev/api/public/reliability) · **90-Day Independent Status:** [modelpop-ai.github.io/status](https://modelpop-ai.github.io/status/) · **Daily Benchmarks:** [modelpop-ai.github.io/benchmarks](https://modelpop-ai.github.io/benchmarks/) · **Hugging Face Mirror:** [huggingface.co/modelpop-ai](https://huggingface.co/modelpop-ai) · **Product Hunt:** [producthunt.com/products/modelpop-ai](https://www.producthunt.com/products/modelpop-ai) · **llms.txt:** [`/llms.txt`](https://modelpop.dev/llms.txt)
 
