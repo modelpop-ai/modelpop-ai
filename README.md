@@ -9,26 +9,26 @@
 
 | Modality | Flagship Models | Verified ModelPop USD Pricing | Highlights & Scope |
 | :--- | :--- | :--- | :--- |
-| **Video (4K & Omni-Ref)** | **ByteDance Seedance 2.6 (`seedance-2.6` / `seedance-2.6-flash`)** | `2.6`: 720p **`$0.189/s`** · 1080p **`$0.429/s`** · Native 4K **`$0.719/s`** *(w/ ref video flat `$0.319/$0.699/$1.29/s`)* · `Flash`: `$0.119/$0.269/s` | **25%–33% below BytePlus official**, `4–30s` integer, native stereo audio, up to 30 imgs / 10 videos / 10 audios (`$0` audio fee). Cost-optimized async production queue (~5–15 min; `$0` fail refunds) · [Pricing Audit](https://modelpop.dev/blog/seedance-2-6-vs-kling-4-5-api-pricing-guide-2026) |
-| **Video (45s 1080P)** | **Kling 4.5 Preview (`kling-4.5-preview`)** | Flat native 1080P **`$0.149/s`** (`$0.745/5s` · `$6.705/45s`) | **24% off official/fal promo (`$0.197/s`) · 39% off list (`$0.246/s`)**, `4–45s` continuous shots, native stereo audio, start/end frames. Async production queue (~5–15 min) |
+| **Video (4K & Omni-Ref)** | **ByteDance Seedance 2.6 (`seedance-2.6` / `seedance-2.6-flash`)** | `2.6`: 720p **`$0.189/s`** · 1080p **`$0.429/s`** · Native 4K **`$0.719/s`** *(w/ ref video flat `$0.319/$0.699/$1.29/s`)* · `Flash`: `$0.119/$0.269/s` | **25%–33% below BytePlus official**, **3-tier cross-site redundancy** (`~2.5–3 min` pure T2V lane; `~5–15 min` 4K/Omni-Ref), `4–30s` integer, native stereo audio, up to 30 imgs / 10 videos / 10 audios (`$0` audio fee) · [Pricing Audit](https://modelpop.dev/blog/seedance-2-6-vs-kling-4-5-api-pricing-guide-2026) |
+| **Video (45s 1080P)** | **Kling 4.5 Preview (`kling-4.5-preview`)** | Flat native 1080P **`$0.149/s`** (`$0.745/5s` · `$6.705/45s`) | **24% off official/fal promo (`$0.197/s`) · 39% off list (`$0.246/s`)**, **2-tier cross-site redundancy**, `4–45s` continuous shots, native stereo audio, start/end frames |
 | **Video (Fast Multi-Tier)** | **Sand AI Magi-2 · Alibaba HappyWan (Wan 4) · MiniMax H3 · Seedance 2.5 · Grok 1.5** | `magi-2`: **`$0.072/s`** (1080P stereo) · `happywan`: **`$0.028/$0.056/$0.112/s`** (2–45s) · `MiniMax-H3`: **`$0.037/$0.049/$0.061/s`** (9 free ref imgs) · `seedance-2.5-cn` native 4K `~$0.622/s` · `grok-imagine-video-1.5`: `$0.029/$0.049/s` | Unified `POST /v1/videos` + native endpoints, multi-tier redundancy, 100% true native resolution (zero upscaling), automatic `$0` failure refunds |
 | **Image (Native 4K)** | **Google Nano Banana 3 (`nano-banana-3`) · GPT Image 2.6 (`flare`/`sunburst`) · Seedream 5.5** | `nano-banana-3`: 1K/2K **`$0.019`** · Native 4K **`$0.024`** (14 ref edits) · `gpt-image-2.6-flare`: **`$0.011`** (1K/2K) / **`$0.015`** (4K) · `Seedream5.5`: `$0.017/$0.029` (1K–2K) | **43%–90% below official list rates**, `/v1/images/generations` & `/v1/images/edits`, automatic `$0` failure refunds |
 | **Image (No Discord)** | **Midjourney V8.2 / V7 / Async Grid** | Async 4-img grid **`$0.045/grid`** (`POST /generations`) · Sync V8.2/V7 `$0.045/img` (`--hd` 2K `$0.056/img`) | Standard REST API, zero Discord account or monthly seat fees |
-| **Text & Coding Agents** | **GPT-6.3 Astra · Claude Opus 5.6 / 5.5 / Sonnet 5.5 · Gemini 4 · DeepSeek V4 · Grok 4.7** | `gpt-6.3-astra`: **`$1.80 / $9.00`** per 1M (`$0.09` cache, flat across 1.05M context — **-77.5%**) · `claude-opus-5-6` (1M ctx, 128K out, adaptive thinking): **`$1.25 / $6.25`** (**-69%**) · `claude-sonnet-5-5`: `$0.62 / $3.10` · `deepseek-v4.1-flash`: `$0.08 / $0.32` | Drop-in OpenAI `/v1/chat/completions` & `/v1/responses`, native Anthropic `/v1/messages` (Claude Code / Cursor / Cline), Gemini `/v1beta` |
+| **Text & Coding Agents** | **Claude Opus 5.6 / 5.5 / Sonnet 5.5 · GPT-6.3 Astra · Gemini 4 · DeepSeek V4 · Grok 4.7** | `claude-opus-5-6` (1M ctx, 128K out, adaptive thinking): **`$1.25 / $6.25`** (`$0.0625` cache — **-69%**) · `gpt-6.3-astra`: **`$1.80 / $9.00`** (`$0.09` cache, flat across 1.05M context — **-77.5%**) · `claude-sonnet-5-5`: `$0.62 / $3.10` · `deepseek-v4.1-flash`: `$0.08 / $0.32` | Drop-in OpenAI `/v1/chat/completions` & `/v1/responses`, native Anthropic `/v1/messages` (Claude Code / Cursor / Cline), Gemini `/v1beta` |
 
 ---
 
 ## 1-Command Developer Integrations
 
 ```bash
-# 1. Hosted Zero-Install Remote Streamable HTTP MCP (v1.1.8)
+# 1. Hosted Zero-Install Remote Streamable HTTP MCP (v1.1.8 · mcptry 100/100, #1 Design & Creative)
 claude mcp add --transport http modelpop https://modelpop.dev/mcp \
   --header "Authorization: Bearer $MODELPOP_API_KEY"
 
 # 2. Local Stdio MCP Server (Claude Code, Cursor, Windsurf, Cline, Claude Desktop)
 npx -y modelpop-mcp-server
 
-# 3. Official Agent Skills (live pricing check + exact per-family media payloads)
+# 3. Official Agent Skills (v1.2.1 · live pricing check + exact per-family media payloads)
 npx skills add modelpop-ai/skills
 ```
 
@@ -40,27 +40,28 @@ npx skills add modelpop-ai/skills
 ## Official Open-Source Repositories
 
 ### Core Integrations, Benchmarks & Monitoring
-- **[modelpop-mcp-server](https://github.com/modelpop-ai/modelpop-mcp-server)** (`v1.1.8` on [npm](https://www.npmjs.com/package/modelpop-mcp-server) · Official MCP Registry · [Glama Verified](https://glama.ai/mcp/servers/modelpop-ai/modelpop-mcp-server) · [mcptry Verified](https://mcptry.com/servers/io.github.modelpop-ai/modelpop-mcp-server)) — Remote HTTP & Stdio MCP server with live catalog discovery and video/image/Midjourney generation tools.
+- **[modelpop-mcp-server](https://github.com/modelpop-ai/modelpop-mcp-server)** (`v1.1.8` on [npm](https://www.npmjs.com/package/modelpop-mcp-server) · Official MCP Registry · [Glama Verified](https://glama.ai/mcp/servers/modelpop-ai/modelpop-mcp-server) · [**mcptry `100/100`, `#1` in Design & Creative**](https://mcptry.com/servers/io.github.modelpop-ai/modelpop-mcp-server)) — Remote HTTP & Stdio MCP server with live catalog discovery and video/image/Midjourney generation tools.
 - **[comfyui-modelpop](https://github.com/modelpop-ai/comfyui-modelpop)** (`v1.0.2` · **Officially Registered in ComfyUI Manager**) — Custom ComfyUI nodes & drag-and-drop JSON workflows for Seedance 2.6, Kling 4.5, Magi-2, MiniMax H3, HappyWan, Nano Banana 3 & Midjourney.
 - **[n8n-nodes-modelpop](https://github.com/modelpop-ai/n8n-nodes-modelpop)** (`v1.0.4` on [npm](https://www.npmjs.com/package/n8n-nodes-modelpop)) — Official n8n community node & workflow templates for automated AI video, image, and LLM pipelines.
-- **[skills](https://github.com/modelpop-ai/skills)** (`npx skills add modelpop-ai/skills`) — Official Agent Skills for Claude Code, Cursor, Codex, OpenClaw & Antigravity.
+- **[skills](https://github.com/modelpop-ai/skills)** (`v1.2.1` · `npx skills add modelpop-ai/skills`) — Official Agent Skills for Claude Code, Cursor, Codex, OpenClaw & Antigravity.
 - **[benchmarks](https://github.com/modelpop-ai/benchmarks)** ([GitHub Pages](https://modelpop-ai.github.io/benchmarks/) · [Hugging Face Space](https://huggingface.co/spaces/modelpop-ai/multimodal-ai-api-pricing-2026) · [HF Dataset](https://huggingface.co/datasets/modelpop-ai/multimodal-ai-api-pricing-2026)) — Daily GitHub-Actions-synced live pricing tracker comparing ModelPop AI vs OpenRouter & official vendor rates.
 - **[modelpop-examples](https://github.com/modelpop-ai/modelpop-examples)** — Python, Node.js, cURL quickstarts & 1-line `fal.subscribe()` / `replicate.run()` drop-in adapters.
 - **[status](https://github.com/modelpop-ai/status)** ([90-Day Dashboard](https://modelpop-ai.github.io/status/)) — Independent 15-minute GitHub Actions US-runner uptime & `/api/public/reliability` archival ledger.
 
-### Standalone Zero-Dependency MIT SDKs (Python + Node.js CLIs)
-- **[seedance-2-6-api](https://github.com/modelpop-ai/seedance-2-6-api)** — ByteDance Seedance 2.6 & 2.6-Flash (Native 4K + full Omni-Reference `video_urls`/`audio_urls`).
-- **[kling-4-5-api](https://github.com/modelpop-ai/kling-4-5-api)** — Kling 4.5 Preview (`1080P`, 4–45s continuous shots + stereo audio).
+### Standalone Zero-Dependency MIT SDKs (9 Python + Node.js CLIs)
+- **[claude-opus-5-6-api](https://github.com/modelpop-ai/claude-opus-5-6-api)** — Anthropic Claude Opus 5.6 (`$1.25/$6.25` per 1M, `$0.0625` cache, `-69%`, 1M ctx, 128K out, adaptive thinking & automatic `claude-opus-5-5` fallback).
+- **[gpt-6-3-astra-api](https://github.com/modelpop-ai/gpt-6-3-astra-api)** — OpenAI GPT-6.3 Astra (`$1.80/$9.00` per 1M, `$0.09` cache, `-77.5%`, flat across 1.05M context, `/v1/chat/completions` & `/v1/responses`).
+- **[seedance-2-6-api](https://github.com/modelpop-ai/seedance-2-6-api)** — ByteDance Seedance 2.6 & 2.6-Flash (Native 4K + full Omni-Reference `video_urls`/`audio_urls`, 3-tier redundancy).
+- **[kling-4-5-api](https://github.com/modelpop-ai/kling-4-5-api)** — Kling 4.5 Preview (`1080P`, 4–45s continuous shots + stereo audio, 2-tier redundancy).
 - **[magi-2-api](https://github.com/modelpop-ai/magi-2-api)** — Sand AI Magi-2 (`1080P` native audio-video, up to 10 images / 5 videos / 5 audios).
 - **[happywan-api](https://github.com/modelpop-ai/happywan-api)** — Alibaba HappyWan / Wan 4 (`2–45s`, `$0.028–$0.112/s`, native audio included).
-- **[midjourney-rest-api](https://github.com/modelpop-ai/midjourney-rest-api)** — Midjourney V8.2, V7 & Async Grid over standard REST (no Discord).
-- **[gpt-6-3-astra-api](https://github.com/modelpop-ai/gpt-6-3-astra-api)** — OpenAI GPT-6.3 Astra (`$1.80/$9.00` per 1M, `$0.09` cache, `-77.5%`, flat across 1.05M context, `/v1/chat/completions` & `/v1/responses`).
 - **[minimax-h3-api](https://github.com/modelpop-ai/minimax-h3-api)** — MiniMax-H3 (`$0.037–$0.061/s`, **9 free reference images**, `4–30s`) & H3-Max (`4K $0.144/s`).
+- **[midjourney-rest-api](https://github.com/modelpop-ai/midjourney-rest-api)** — Midjourney V8.2, V7 & Async Grid over standard REST (no Discord).
 - **[nano-banana-3-api](https://github.com/modelpop-ai/nano-banana-3-api)** — Google Nano Banana 3 (`$0.019` 1K/2K · `$0.024` 4K + 14-reference image editing).
 
 ---
 
 ## Prompt Hubs, Privacy & Honest Boundaries
 - **109 Copy-Ready Multimodal Prompts & 13 Production API Spec Hubs** (Markdown-ready via `Accept: text/markdown`, incl. [`seedance-2.6`](https://modelpop.dev/prompts/model/seedance-2.6) & [`kling-4.5`](https://modelpop.dev/prompts/model/kling-4.5)): [modelpop.dev/prompts](https://modelpop.dev/prompts)
-- **Billing & Privacy:** Prepaid USD packs (`$5 / $20 / $50 / $100`, Visa/Mastercard/AMEX/JCB/Apple Pay/Google Pay/Alipay/WeChat Pay + global & local wallets via Waffo Pancake MoR, 14-day refund on unused balance). No gateway media archiving or model training; optional Enterprise ZDR routing & formal DPA (`hi@modelpop.dev`).
+- **Billing & Refund Policy:** Prepaid USD packs (`$5 / $20 / $50 / $100`, Visa/Mastercard/AMEX/JCB/Apple Pay/Google Pay/Alipay/WeChat Pay + global & local wallets via Waffo Pancake MoR). Failed media tasks auto-refund to `$0`; consumed API credits are strictly non-refundable, while remaining unused prepaid balance is refundable within 14 calendar days ([Refund Policy](https://modelpop.dev/refund-policy)). No gateway media archiving or model training; optional Enterprise ZDR routing & formal DPA (`hi@modelpop.dev`).
 - **Disambiguation:** ModelPop AI (`https://modelpop.dev`) is an independent unified AI API gateway and is not affiliated with Makvona ModelPop (paint markers), ModeLoop, ModelPort, or ModelAPI.
