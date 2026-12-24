@@ -2,7 +2,7 @@
 
 [![ModelPop AI - One API for Seedance 2.6 4K, Kling 4.5 & 50+ AI models | Product Hunt](https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1369332&theme=light)](https://www.producthunt.com/products/modelpop-ai?embed=true&utm_source=badge-featured&utm_medium=badge&utm_campaign=badge-modelpop-ai)
 
-> **One API key · Pay-as-you-go USD (`$5` min) · `$0/mo` subscription · `0%` top-up fee · Native `Idempotency-Key` (24h `$0` retry replay) · Automatic `$0` refunds on failed media tasks.**  
+> **One API key · Pay-as-you-go USD (`$5` min) · `$0/mo` subscription · `0%` top-up fee · Native `Idempotency-Key` (24h `$0` retry replay) · Automatic `$0` refunds on failed media tasks.**
 > **Website:** [modelpop.dev](https://modelpop.dev) · **Web AI Studio (Live Browser Generator):** [modelpop.dev/studio](https://modelpop.dev/studio) · **Live Pricing JSON (57 Models · 12 Providers):** [`/api/pricing`](https://modelpop.dev/api/pricing) · **Cost Calculator:** [`/calculator`](https://modelpop.dev/calculator) · **30-Day Delivery & `$0` Refund Proof:** [`/api/public/reliability`](https://modelpop.dev/api/public/reliability) · **90-Day Independent Status:** [modelpop-ai.github.io/status](https://modelpop-ai.github.io/status/) · **Daily Benchmarks:** [modelpop-ai.github.io/benchmarks](https://modelpop-ai.github.io/benchmarks/) · **Hugging Face Mirror:** [huggingface.co/modelpop-ai](https://huggingface.co/modelpop-ai) · **Product Hunt:** [producthunt.com/products/modelpop-ai](https://www.producthunt.com/products/modelpop-ai) · **llms.txt:** [`/llms.txt`](https://modelpop.dev/llms.txt)
 
 ---
@@ -28,26 +28,26 @@
 claude mcp add --transport http modelpop https://modelpop.dev/mcp \
   --header "Authorization: Bearer $MODELPOP_API_KEY"
 
-# 2. Local Stdio MCP Server (v1.1.9 · Claude Code, Cursor, Windsurf, Cline, Claude Desktop)
+# 2. Local Stdio MCP Server (v1.1.10 · Claude Code, Cursor, Windsurf, Cline, Claude Desktop)
 npx -y modelpop-mcp-server
 
-# 3. Official Agent Skills (v1.2.2 · skills-hub.ai Security Grade A 100/100)
+# 3. Official Agent Skills (v1.2.3 · skills-hub.ai Security Grade A 100/100)
 npx skills add modelpop-ai/skills
 npx @skills-hub-ai/cli install modelpop-api
 ```
 
 - **ComfyUI Manager (Official 1-Click Install):** Search **`ModelPop AI Multimodal API Nodes`** (`comfyui-modelpop`, `v1.0.3`) directly inside ComfyUI Manager — includes full `muse-video-2` + drag-and-drop JSON workflows for Seedance 2.6 4K, Kling 4.5 45s, Magi-2 & HappyWan.
-- **n8n Community Node (`v1.0.5` on npm):** Install `n8n-nodes-modelpop` in n8n Settings → Community Nodes (supports Meta Muse Video 2.0, Seedance 2.6, Kling 4.5, Magi-2, 21-min async polling & `Idempotency-Key`).
+- **n8n Community Node (`v1.0.6` on npm):** Install `n8n-nodes-modelpop` in n8n Settings → Community Nodes (supports Meta Muse Video 2.0, Seedance 2.6, Kling 4.5, Magi-2, 21-min async polling & `Idempotency-Key`).
 
 ---
 
 ## Official Open-Source Repositories
 
 ### Core Integrations, Benchmarks & Monitoring
-- **[modelpop-mcp-server](https://github.com/modelpop-ai/modelpop-mcp-server)** (`v1.1.9` on [npm](https://www.npmjs.com/package/modelpop-mcp-server) · Official MCP Registry · [Glama Verified](https://glama.ai/mcp/servers/modelpop-ai/modelpop-mcp-server) · [**mcptry `100/100`, `#1` in Design & Creative**](https://mcptry.com/servers/io.github.modelpop-ai/modelpop-mcp-server)) — Remote HTTP & Stdio MCP server with live catalog discovery and Meta Muse Video 2.0 / video / image / Midjourney tools.
+- **[modelpop-mcp-server](https://github.com/modelpop-ai/modelpop-mcp-server)** (`v1.1.10` on [npm](https://www.npmjs.com/package/modelpop-mcp-server) · Official MCP Registry · [Glama Verified](https://glama.ai/mcp/servers/modelpop-ai/modelpop-mcp-server) · [**mcptry `100/100`, `#1` in Design & Creative**](https://mcptry.com/servers/io.github.modelpop-ai/modelpop-mcp-server)) — Remote HTTP & Stdio MCP server with live catalog discovery and Meta Muse Video 2.0 / video / image / Midjourney tools.
 - **[comfyui-modelpop](https://github.com/modelpop-ai/comfyui-modelpop)** (`v1.0.3` · **Officially Registered in ComfyUI Manager**) — Custom ComfyUI nodes & drag-and-drop JSON workflows for Meta Muse Video 2.0, Seedance 2.6, Kling 4.5, Magi-2, MiniMax H3, HappyWan, Nano Banana 3 & Midjourney.
-- **[n8n-nodes-modelpop](https://github.com/modelpop-ai/n8n-nodes-modelpop)** (`v1.0.5` on [npm](https://www.npmjs.com/package/n8n-nodes-modelpop)) — Official n8n community node & workflow templates for automated AI video, image, and LLM pipelines.
-- **[skills](https://github.com/modelpop-ai/skills)** (`v1.2.2` · `npx skills add modelpop-ai/skills` · [**skills-hub.ai Security Grade A `100/100`**](https://skills-hub.ai/skills/modelpop-api)) — Official Agent Skills for Claude Code, Cursor, Codex, OpenClaw & Antigravity.
+- **[n8n-nodes-modelpop](https://github.com/modelpop-ai/n8n-nodes-modelpop)** (`v1.0.6` on [npm](https://www.npmjs.com/package/n8n-nodes-modelpop)) — Official n8n community node & workflow templates for automated AI video, image, and LLM pipelines.
+- **[skills](https://github.com/modelpop-ai/skills)** (`v1.2.3` · `npx skills add modelpop-ai/skills` · [**skills-hub.ai Security Grade A `100/100`**](https://skills-hub.ai/skills/modelpop-api)) — Official Agent Skills for Claude Code, Cursor, Codex, OpenClaw & Antigravity.
 - **[benchmarks](https://github.com/modelpop-ai/benchmarks)** ([GitHub Pages](https://modelpop-ai.github.io/benchmarks/) · [Hugging Face Space](https://huggingface.co/spaces/modelpop-ai/multimodal-ai-api-pricing-2026) · [HF Dataset](https://huggingface.co/datasets/modelpop-ai/multimodal-ai-api-pricing-2026)) — Daily GitHub-Actions-synced live pricing tracker comparing ModelPop AI vs OpenRouter & official vendor rates.
 - **[modelpop-examples](https://github.com/modelpop-ai/modelpop-examples)** — Python, Node.js, cURL quickstarts & 1-line `fal.subscribe()` / `replicate.run()` drop-in adapters (incl. Meta Muse Video 2.0).
 - **[status](https://github.com/modelpop-ai/status)** ([90-Day Dashboard](https://modelpop-ai.github.io/status/)) — Independent 15-minute GitHub Actions US-runner uptime & `/api/public/reliability` archival ledger.
