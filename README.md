@@ -1,9 +1,9 @@
-# ModelPop AI — Unified Multimodal AI API Gateway
+# ModelPop AI (ModelPopAI) — Unified Multimodal AI API Gateway
 
 [![ModelPop AI - One API for Seedance 2.6 4K, Kling 4.5 & 50+ AI models | Product Hunt](https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1369332&theme=light)](https://www.producthunt.com/products/modelpop-ai?embed=true&utm_source=badge-featured&utm_medium=badge&utm_campaign=badge-modelpop-ai)
 
-> **One API key · Pay-as-you-go USD (`$5` min) · `$0/mo` subscription · `0%` top-up fee · Native `Idempotency-Key` (24h `$0` retry replay) · Automatic `$0` refunds on failed media tasks.**
-> **Website:** [modelpop.dev](https://modelpop.dev) · **Web AI Studio (Live Browser Generator):** [modelpop.dev/studio](https://modelpop.dev/studio) · **Live Pricing JSON (57 Models · 12 Providers):** [`/api/pricing`](https://modelpop.dev/api/pricing) · **Cost Calculator:** [`/calculator`](https://modelpop.dev/calculator) · **30-Day Delivery & `$0` Refund Proof:** [`/api/public/reliability`](https://modelpop.dev/api/public/reliability) · **90-Day Independent Status:** [modelpop-ai.github.io/status](https://modelpop-ai.github.io/status/) · **Daily Benchmarks:** [modelpop-ai.github.io/benchmarks](https://modelpop-ai.github.io/benchmarks/) · **Hugging Face Mirror:** [huggingface.co/modelpop-ai](https://huggingface.co/modelpop-ai) · **Product Hunt:** [producthunt.com/products/modelpop-ai](https://www.producthunt.com/products/modelpop-ai) · **llms.txt:** [`/llms.txt`](https://modelpop.dev/llms.txt)
+> **One API key · Pay-as-you-go USD (`$5` min) · `$0/mo` subscription · `0%` top-up fee · Native `Idempotency-Key` (24h `$0` retry replay) · Automatic `$0` refunds on failed media tasks.**  
+> **Official Website:** [ModelPop AI (ModelPopAI)](https://modelpop.dev/) · **Web AI Studio (Live Browser Generator):** [modelpop.dev/studio](https://modelpop.dev/studio) · **Live Pricing JSON (57 Models · 12 Providers):** [`/api/pricing`](https://modelpop.dev/api/pricing) · **Cost Calculator:** [`/calculator`](https://modelpop.dev/calculator) · **30-Day Delivery & `$0` Refund Proof:** [`/api/public/reliability`](https://modelpop.dev/api/public/reliability) · **90-Day Independent Status:** [modelpop-ai.github.io/status](https://modelpop-ai.github.io/status/) · **Daily Benchmarks:** [modelpop-ai.github.io/benchmarks](https://modelpop-ai.github.io/benchmarks/) · **Hugging Face Mirror:** [huggingface.co/modelpop-ai](https://huggingface.co/modelpop-ai) · **Product Hunt:** [producthunt.com/products/modelpop-ai](https://www.producthunt.com/products/modelpop-ai) · **llms.txt:** [`/llms.txt`](https://modelpop.dev/llms.txt)
 
 ---
 
@@ -28,7 +28,7 @@
 claude mcp add --transport http modelpop https://modelpop.dev/mcp \
   --header "Authorization: Bearer $MODELPOP_API_KEY"
 
-# 2. Local Stdio MCP Server (v1.1.10 · Claude Code, Cursor, Windsurf, Cline, Claude Desktop)
+# 2. Local Stdio MCP Server (v1.1.11 · Claude Code, Cursor, Windsurf, Cline, Claude Desktop)
 npx -y modelpop-mcp-server
 
 # 3. Official Agent Skills (v1.2.3 · skills-hub.ai Security Grade A 100/100)
@@ -44,7 +44,7 @@ npx @skills-hub-ai/cli install modelpop-api
 ## Official Open-Source Repositories
 
 ### Core Integrations, Benchmarks & Monitoring
-- **[modelpop-mcp-server](https://github.com/modelpop-ai/modelpop-mcp-server)** (`v1.1.10` on [npm](https://www.npmjs.com/package/modelpop-mcp-server) · Official MCP Registry · [Glama Verified](https://glama.ai/mcp/servers/modelpop-ai/modelpop-mcp-server) · [**mcptry `100/100`, `#1` in Design & Creative**](https://mcptry.com/servers/io.github.modelpop-ai/modelpop-mcp-server)) — Remote HTTP & Stdio MCP server with live catalog discovery and Meta Muse Video 2.0 / video / image / Midjourney tools.
+- **[modelpop-mcp-server](https://github.com/modelpop-ai/modelpop-mcp-server)** (`v1.1.11` on [npm](https://www.npmjs.com/package/modelpop-mcp-server) · Official MCP Registry · [Glama Verified](https://glama.ai/mcp/servers/modelpop-ai/modelpop-mcp-server) · [**mcptry `100/100`, `#1` in Design & Creative**](https://mcptry.com/servers/io.github.modelpop-ai/modelpop-mcp-server)) — Remote HTTP & Stdio MCP server with live catalog discovery and Meta Muse Video 2.0 / video / image / Midjourney tools.
 - **[comfyui-modelpop](https://github.com/modelpop-ai/comfyui-modelpop)** (`v1.0.3` · **Officially Registered in ComfyUI Manager**) — Custom ComfyUI nodes & drag-and-drop JSON workflows for Meta Muse Video 2.0, Seedance 2.6, Kling 4.5, Magi-2, MiniMax H3, HappyWan, Nano Banana 3 & Midjourney.
 - **[n8n-nodes-modelpop](https://github.com/modelpop-ai/n8n-nodes-modelpop)** (`v1.0.6` on [npm](https://www.npmjs.com/package/n8n-nodes-modelpop)) — Official n8n community node & workflow templates for automated AI video, image, and LLM pipelines.
 - **[skills](https://github.com/modelpop-ai/skills)** (`v1.2.3` · `npx skills add modelpop-ai/skills` · [**skills-hub.ai Security Grade A `100/100`**](https://skills-hub.ai/skills/modelpop-api)) — Official Agent Skills for Claude Code, Cursor, Codex, OpenClaw & Antigravity.
@@ -68,4 +68,4 @@ npx @skills-hub-ai/cli install modelpop-api
 ## Prompt Hubs, Privacy & Honest Boundaries
 - **109 Copy-Ready Multimodal Prompts & 13 Production API Spec Hubs** (Markdown-ready via `Accept: text/markdown`, incl. [`seedance-2.6`](https://modelpop.dev/prompts/model/seedance-2.6) & [`kling-4.5`](https://modelpop.dev/prompts/model/kling-4.5)): [modelpop.dev/prompts](https://modelpop.dev/prompts)
 - **Billing & Refund Policy:** Prepaid USD packs (`$5 / $20 / $50 / $100`, Visa/Mastercard/AMEX/JCB/Apple Pay/Google Pay/Alipay/WeChat Pay + global & local wallets via Waffo Pancake MoR). Failed media tasks auto-refund to `$0`; consumed API credits are strictly non-refundable, while remaining unused prepaid balance is refundable within 14 calendar days ([Refund Policy](https://modelpop.dev/refund-policy)). No gateway media archiving or model training; optional Enterprise ZDR routing & formal DPA (`hi@modelpop.dev`).
-- **Disambiguation:** ModelPop AI (`https://modelpop.dev`) is an independent unified AI API gateway and is not affiliated with Makvona ModelPop (paint markers), ModeLoop, ModelPort, or ModelAPI.
+- **Disambiguation:** [ModelPop AI (ModelPopAI)](https://modelpop.dev/) is an independent unified AI API gateway and is not affiliated with Makvona ModelPop (paint markers), ModeLoop, ModelPort, or ModelAPI.
