@@ -28,7 +28,7 @@
 claude mcp add --transport http modelpop https://modelpop.dev/mcp \
   --header "Authorization: Bearer $MODELPOP_API_KEY"
 
-# 2. Local Stdio MCP Server (v1.1.11 · Claude Code, Cursor, Windsurf, Cline, Claude Desktop)
+# 2. Local Stdio MCP Server (v1.1.12 · Claude Code, Cursor, Windsurf, Cline, Claude Desktop)
 npx -y modelpop-mcp-server
 
 # 3. Official Agent Skills (v1.2.3 · skills-hub.ai Security Grade A 100/100)
@@ -36,19 +36,19 @@ npx skills add modelpop-ai/skills
 npx @skills-hub-ai/cli install modelpop-api
 ```
 
-- **ComfyUI Manager (Official 1-Click Install):** Search **`ModelPop AI Multimodal API Nodes`** (`comfyui-modelpop`, `v1.0.3`) directly inside ComfyUI Manager — includes full `muse-video-2` + drag-and-drop JSON workflows for Seedance 2.6 4K, Kling 4.5 45s, Magi-2 & HappyWan.
+- **ComfyUI Manager (Official 1-Click Install):** Search **`ModelPop AI Multimodal API Nodes`** (`comfyui-modelpop`, `v1.0.4`) directly inside ComfyUI Manager — includes full `muse-video-2` + drag-and-drop JSON workflows for Seedance 2.6 4K, Kling 4.5 45s, Magi-2 & HappyWan.
 - **n8n Community Node (`v1.0.6` on npm):** Install `n8n-nodes-modelpop` in n8n Settings → Community Nodes (supports Meta Muse Video 2.0, Seedance 2.6, Kling 4.5, Magi-2, 21-min async polling & `Idempotency-Key`).
-- **Dify Marketplace Plugin (`v0.1.1` · LIVE on [Dify Marketplace](https://marketplace.dify.ai/plugin/modelpop/modelpop_media)):** Open-source MIT Dify tool plugin ([`dify-plugin-modelpop`](https://github.com/modelpop-ai/dify-plugin-modelpop), PRs [#4588](https://github.com/langgenius/dify-plugins/pull/4588) & [#4607](https://github.com/langgenius/dify-plugins/pull/4607) merged) for live USD catalog discovery, image generation/editing (with native Dify file uploads), and async video generation + polling.
+- **Dify Marketplace Plugin (`v0.1.2` LIVE on [Dify Marketplace](https://marketplace.dify.ai/plugin/modelpop/modelpop_media) · `v0.1.3` PR [#4658](https://github.com/langgenius/dify-plugins/pull/4658)):** Open-source MIT Dify tool plugin ([`dify-plugin-modelpop`](https://github.com/modelpop-ai/dify-plugin-modelpop), PRs [#4588](https://github.com/langgenius/dify-plugins/pull/4588), [#4607](https://github.com/langgenius/dify-plugins/pull/4607) & [#4635](https://github.com/langgenius/dify-plugins/pull/4635) merged) for live USD catalog discovery, image generation/editing (with native Dify file uploads), and async video generation + polling.
 
 ---
 
 ## Official Open-Source Repositories
 
 ### Core Integrations, Benchmarks & Monitoring
-- **[modelpop-mcp-server](https://github.com/modelpop-ai/modelpop-mcp-server)** (`v1.1.11` on [npm](https://www.npmjs.com/package/modelpop-mcp-server) · Official MCP Registry · [Glama Verified](https://glama.ai/mcp/servers/modelpop-ai/modelpop-mcp-server) · [**mcptry `100/100`, `#1` in Design & Creative**](https://mcptry.com/servers/io.github.modelpop-ai/modelpop-mcp-server)) — Remote HTTP & Stdio MCP server with live catalog discovery and Meta Muse Video 2.0 / video / image / Midjourney tools.
-- **[comfyui-modelpop](https://github.com/modelpop-ai/comfyui-modelpop)** (`v1.0.3` · **Officially Registered in ComfyUI Manager**) — Custom ComfyUI nodes & drag-and-drop JSON workflows for Meta Muse Video 2.0, Seedance 2.6, Kling 4.5, Magi-2, MiniMax H3, HappyWan, Nano Banana 3 & Midjourney.
+- **[modelpop-mcp-server](https://github.com/modelpop-ai/modelpop-mcp-server)** (`v1.1.12` on [npm](https://www.npmjs.com/package/modelpop-mcp-server) · Official MCP Registry · [Glama Verified](https://glama.ai/mcp/servers/modelpop-ai/modelpop-mcp-server) · [**mcptry `100/100`, `#1` in Design & Creative**](https://mcptry.com/servers/io.github.modelpop-ai/modelpop-mcp-server)) — Remote HTTP & Stdio MCP server with live catalog discovery and Meta Muse Video 2.0 / video / image / Midjourney tools.
+- **[comfyui-modelpop](https://github.com/modelpop-ai/comfyui-modelpop)** (`v1.0.4` · **Officially Registered in ComfyUI Manager**) — Custom ComfyUI nodes & drag-and-drop JSON workflows for Meta Muse Video 2.0, Seedance 2.6, Kling 4.5, Magi-2, MiniMax H3, HappyWan, Nano Banana 3 & Midjourney.
 - **[n8n-nodes-modelpop](https://github.com/modelpop-ai/n8n-nodes-modelpop)** (`v1.0.6` on [npm](https://www.npmjs.com/package/n8n-nodes-modelpop)) — Official n8n community node & workflow templates for automated AI video, image, and LLM pipelines.
-- **[dify-plugin-modelpop](https://github.com/modelpop-ai/dify-plugin-modelpop)** (`v0.1.1` · **LIVE on [Dify Marketplace](https://marketplace.dify.ai/plugin/modelpop/modelpop_media)**) — Official Dify tool plugin for live `/api/pricing` discovery, multi-model image generation/editing, and async video generation with `Idempotency-Key`.
+- **[dify-plugin-modelpop](https://github.com/modelpop-ai/dify-plugin-modelpop)** (`v0.1.3` · **LIVE on [Dify Marketplace](https://marketplace.dify.ai/plugin/modelpop/modelpop_media)**) — Official Dify tool plugin for live `/api/pricing` discovery, multi-model image generation/editing, and async video generation with `Idempotency-Key`.
 - **[skills](https://github.com/modelpop-ai/skills)** (`v1.2.3` · `npx skills add modelpop-ai/skills` · [**skills-hub.ai Security Grade A `100/100`**](https://skills-hub.ai/skills/modelpop-api)) — Official Agent Skills for Claude Code, Cursor, Codex, OpenClaw & Antigravity.
 - **[benchmarks](https://github.com/modelpop-ai/benchmarks)** ([GitHub Pages](https://modelpop-ai.github.io/benchmarks/) · [Hugging Face Collection](https://huggingface.co/collections/modelpop-ai/modelpop-ai-multimodal-ai-api-pricing-and-benchmarks) · [HF Space](https://huggingface.co/spaces/modelpop-ai/multimodal-ai-api-pricing-2026) · [HF Dataset](https://huggingface.co/datasets/modelpop-ai/multimodal-ai-api-pricing-2026)) — Daily GitHub-Actions-synced live pricing tracker comparing ModelPop AI vs OpenRouter & official vendor rates.
 - **[modelpop-examples](https://github.com/modelpop-ai/modelpop-examples)** — Python, Node.js, cURL quickstarts & 1-line `fal.subscribe()` / `replicate.run()` drop-in adapters (incl. Meta Muse Video 2.0).
@@ -60,7 +60,7 @@ npx @skills-hub-ai/cli install modelpop-api
 - **[seedance-2-6-api](https://github.com/modelpop-ai/seedance-2-6-api)** — ByteDance Seedance 2.6 & 2.6-Flash (Native 4K + full Omni-Reference `video_urls`/`audio_urls`, 3-tier redundancy).
 - **[kling-4-5-api](https://github.com/modelpop-ai/kling-4-5-api)** — Kling 4.5 Preview (`1080P`, 4–45s continuous shots + stereo audio, 2-tier redundancy).
 - **[magi-2-api](https://github.com/modelpop-ai/magi-2-api)** — Sand AI Magi-2 (`1080P` native audio-video, up to 10 images / 5 videos / 5 audios).
-- **[happywan-api](https://github.com/modelpop-ai/happywan-api)** — Alibaba HappyWan / Wan 4 (`2–45s`, `$0.028–$0.112/s`, native audio included).
+- **[happywan-api](https://github.com/modelpop-ai/happywan-api)** — Alibaba HappyWan / Wan 4 (`4–45s`, `$0.028–$0.112/s`, native audio included).
 - **[minimax-h3-api](https://github.com/modelpop-ai/minimax-h3-api)** — MiniMax-H3 (`$0.037–$0.061/s`, **9 free reference images**, `4–30s`) & H3-Max (`4K $0.144/s`).
 - **[midjourney-rest-api](https://github.com/modelpop-ai/midjourney-rest-api)** — Midjourney **V9 (`$0.049` 1K incl. `--thinking` / `$0.075` 2K `--hd`)**, V8.2, V7 & Async Grid over standard REST (no Discord).
 - **[nano-banana-3-api](https://github.com/modelpop-ai/nano-banana-3-api)** — Google Nano Banana 3 (`$0.019` 1K/2K · `$0.024` 4K + 14-reference image editing).
